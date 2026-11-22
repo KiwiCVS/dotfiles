@@ -222,6 +222,13 @@ hl.config({
     },
 })
 
+hl.layer_rule({
+    name = "dunst-blur",
+    match = { namespace = "notifications" },
+    blur = true,
+    ignore_alpha = 0.0,
+})
+
 
 ---------------
 ---- INPUT ----
