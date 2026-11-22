@@ -17,7 +17,7 @@
     # Padding & soft font
     padding = 14
     horizontal_padding = 14
-    font = Nunito 11
+    font = Nunito Medium 13
     line_height = 2
     markup = full
     format = "<b>%s</b>\n%b"
