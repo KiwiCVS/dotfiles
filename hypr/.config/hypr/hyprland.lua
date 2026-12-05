@@ -16,8 +16,8 @@
 
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
-    output   = "",
-    mode     = "preferred",
+    output   = "DP-1",
+    mode     = "2560x1440@165",
     position = "auto",
     scale    = "auto",
 })

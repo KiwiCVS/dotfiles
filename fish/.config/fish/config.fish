@@ -2,11 +2,10 @@ if status is-interactive
     # Disable the default Fish greeting
     set -g fish_greeting ""
 
-    # Neofetch
-    neofetch --ascii_colors 7 8 --colors 7 7 8 7 8 7
+    # Fastfetch
+    fastfetch --logo-color-1 white --logo-color-2 "38;5;248" --color-keys white --color-title white --color-output white
 
-    alias neofetch="neofetch --ascii_colors 7 8 --colors 7 7 8 7 8 7"
-
+    alias fastfetch="fastfetch --logo-color-1 white --logo-color-2 '38;5;248' --color-keys white --color-title white --color-output white"
 end
 
 fish_add_path /home/jice/.spicetify
