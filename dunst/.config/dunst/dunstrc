@@ -6,7 +6,7 @@
     offset = (12, 12)
     notification_limit = 5
 
-    # Rounded corners & borders (matches Waybar & Fuzzel)
+    # Rounded corners & borders
     corner_radius = 14
     frame_width = 1
     frame_color = "#ffffff1a"
@@ -24,10 +24,10 @@
     alignment = left
     vertical_alignment = center
 
-    # Hide colorful icons to keep the monochrome aesthetic
+    # Hide icons
     icon_position = off
 
-    # Progress bar (volume/brightness notifications)
+    # Progress bar
     progress_bar = true
     progress_bar_height = 6
     progress_bar_frame_width = 0

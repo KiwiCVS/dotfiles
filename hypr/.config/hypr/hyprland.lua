@@ -42,9 +42,10 @@ local browser = "firefox"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 
-hl.on("hyprland.start", function () 
+hl.on("hyprland.start", function ()
+  hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
   hl.exec_cmd("awww-daemon")
-  hl.exec_cmd("awww img /home/jice/Downloads/077.png")
+  hl.exec_cmd("awww img ~/Downloads/wallpaper.png")
   hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24")
 end)
 
@@ -90,7 +91,6 @@ hl.config({
 
         border_size = 2,
         
-        -- This is set to purple
         col = {
             active_border   = { colors = {"rgba(232, 232, 232, 0.8)"} },
             inactive_border = "rgba(176, 176, 176, 0.8)",

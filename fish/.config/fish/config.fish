@@ -8,4 +8,4 @@ if status is-interactive
     alias fastfetch="fastfetch --logo-color-1 white --logo-color-2 '38;5;248' --color-keys white --color-title white --color-output white"
 end
 
-fish_add_path /home/jice/.spicetify
+fish_add_path ~/.spicetify
