@@ -15,7 +15,7 @@
 | **Vim** | Text editor |
 | **awww** | Wayland wallpaper daemon |
 
-## Prerequisites
+## Installation
 Install the required packages and Nerd Font from the official Arch repositories:
 ```fish
 sudo pacman -S stow git hyprland waybar kitty fish fastfetch fuzzel dunst yazi vim awww ttf-jetbrains-mono-nerd
